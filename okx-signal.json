@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T12:15:11.054Z",
+ "generatedAt": "2027-01-02T12:30:08.109Z",
  "source": "xing-qing-dian-wei getSignalFeed",
  "rules": {
   "dailyProfitTargetU": 10,
