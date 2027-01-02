@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T12:05:42.311Z",
+ "generatedAt": "2027-01-02T12:15:11.054Z",
  "source": "xing-qing-dian-wei getSignalFeed",
  "rules": {
   "dailyProfitTargetU": 10,
@@ -9,11 +9,13 @@
   "minEntriesPerDay": 3,
   "todayEntries": 6,
   "todayProfitU": 21.356524,
-  "guaranteeText": "今日已盈利 21.36 U，到了每天 10 U 目标，已收手：今天不再入场，明天重新开始。"
+  "todayRealizedU": 21.356524,
+  "guaranteeText": "今日已盈利 21.36 U，到了每天 10 U 目标，已收手：今天不再入场（入场 6 次、没满 3 次也不再补），明天重新开始。持仓已全部平仓落袋。",
+  "note": "空间只出信号不下真单；欧易助手在手机本地用你的密钥下单，下单前核对欧易实时价，开仓同时挂止损和目标；今日盈利到10U全平收手、不再开新单。"
  },
  "signals": [
   {
-   "signalId": "2027-01-02-PEPE-short",
+   "signalId": "2027-01-02-PEPE-short-73",
    "symbol": "PEPE",
    "instId": "PEPE-USDT-SWAP",
    "side": "short",
@@ -31,7 +33,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-XRP-short",
+   "signalId": "2027-01-02-XRP-short-75",
    "symbol": "XRP",
    "instId": "XRP-USDT-SWAP",
    "side": "short",
@@ -49,7 +51,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-DOGE-short",
+   "signalId": "2027-01-02-DOGE-short-74",
    "symbol": "DOGE",
    "instId": "DOGE-USDT-SWAP",
    "side": "short",
@@ -67,7 +69,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-BTC-short",
+   "signalId": "2027-01-02-BTC-short-71",
    "symbol": "BTC",
    "instId": "BTC-USDT-SWAP",
    "side": "short",
@@ -85,7 +87,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-ETH-short",
+   "signalId": "2027-01-02-ETH-short-72",
    "symbol": "ETH",
    "instId": "ETH-USDT-SWAP",
    "side": "short",
@@ -103,7 +105,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-SOL-short",
+   "signalId": "2027-01-02-SOL-short-76",
    "symbol": "SOL",
    "instId": "SOL-USDT-SWAP",
    "side": "short",
@@ -121,7 +123,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-WLD-short",
+   "signalId": "2027-01-02-WLD-short-77",
    "symbol": "WLD",
    "instId": "WLD-USDT-SWAP",
    "side": "short",
@@ -139,7 +141,7 @@
    "expiresAt": "2027-01-02T15:59:59.000Z"
   },
   {
-   "signalId": "2027-01-02-ZEC-short",
+   "signalId": "2027-01-02-ZEC-short-78",
    "symbol": "ZEC",
    "instId": "ZEC-USDT-SWAP",
    "side": "short",
